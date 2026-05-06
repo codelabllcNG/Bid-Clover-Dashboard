@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+.small-box {
+  width: clamp(12rem, 17vw, 20rem);
+  height: clamp(12rem, 17vw, 20rem);
+}
+.smaller-box {
+  width: clamp(10rem, 14vw, 18rem);
+  height: clamp(10rem, 14vw, 18rem);
+}
+.smallest-box {
+  width: clamp(9rem, 12vw, 16rem);
+  height: clamp(9rem, 12vw, 16rem);
+}
+
+/* 
+.overflow-up {
+  overflow-y: hidden;
+  overflow-x: scroll;
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+  max-width: 100%;
+  -ms-overflow-style: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+} */
